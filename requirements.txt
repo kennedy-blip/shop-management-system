@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+tinydb
+pydantic
+python-multipart
